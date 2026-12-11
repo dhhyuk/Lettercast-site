@@ -147,6 +147,8 @@ p.sub { color: var(--muted); font-size: 18px; max-width: 40em; margin: 0 auto; }
 .doc h2 { font-size: 21px; margin: 36px 0 8px; padding-top: 8px; border-top: 1px solid var(--line); }
 .doc table { border-collapse: collapse; width: 100%; font-size: 15px; }
 .doc th, .doc td { border-bottom: 1px solid var(--line); padding: 8px 6px; text-align: left; vertical-align: top; }
+.doc .scroll { overflow-x: auto; margin: 14px 0; }
+.doc .scroll table { min-width: 600px; }
 .doc .card { margin: 14px 0; }
 .doc .card h2 { margin-top: 0; font-size: 19px; border-top: 0; padding-top: 0; }
 
@@ -166,8 +168,8 @@ footer a { color: var(--muted); }
 <nav><a class="hide-sm" href="../#features">기능</a><a class="hide-sm" href="../#privacy">개인정보</a><a href="../support/">지원</a><a class="pill" href="../en/privacy/" lang="en">English</a></nav>
 </div></header>
 <main class="doc"><h1 class="serif">개인정보 처리방침</h1>
-<p>시행일: 2026년 11월 9일</p>
-<p>Lettercast(이하 "앱")는 뉴스레터를 모아 읽고, 듣고, 요약해 보는 iOS 앱입니다. 사용자마다 Lettercast 전용 이메일 주소(예: `k7m2x9q4ta@lettercast.my`)를 만들어 드리고, 그 주소로 온 뉴스레터를 앱에 보여 드립니다. 이름·이메일·전화번호 같은 개인정보를 묻지 않으며, 로그인 없이 쓸 수 있습니다.</p>
+<p>시행일: 2026년 12월 10일</p>
+<p>Lettercast(이하 "앱")는 뉴스레터를 모아 읽고, 듣고, 요약해 보는 iOS 앱입니다. 사용자마다 Lettercast 전용 이메일 주소(예: <code>k7m2x9q4ta@lettercast.my</code>)를 만들어 드리고, 그 주소로 온 뉴스레터를 앱에 보여 드립니다. 이름·이메일·전화번호 같은 개인정보를 묻지 않으며, 로그인 없이 쓸 수 있습니다.</p>
 <h2>처리하는 정보</h2>
 <ul>
 <li><strong>Lettercast 주소와 계정 식별자</strong>: 앱을 처음 실행할 때 무작위로 만듭니다. 사용자를 식별할 수 있는 정보는 들어 있지 않습니다.</li>
@@ -203,7 +205,7 @@ footer a { color: var(--muted); }
 <li>요약은 Apple Foundation Models로, 듣기는 iOS 음성 합성으로 모두 iPhone 안에서 처리합니다. 요약하거나 읽어 주려고 메일을 다른 곳에 보내지 않습니다.</li>
 </ul>
 <h2>처리 위탁과 국외 이전</h2>
-<p>| 받는 곳 | 하는 일 | 옮겨지는 정보 | 위치 | |---|---|---|---| | Cloudflare, Inc. | 메일 수신, 잠긴 메일과 계정 정보 보관, 앱과의 통신 | Lettercast 주소로 온 메일(받는 즉시 잠김), 계정 식별자·주소, 구독 중인 뉴스레터 정보(보낸 사람 이름·이메일 주소), 기기 토큰 해시, 공개키, 접속 IP(일시) | 미국 등 Cloudflare의 전 세계 데이터센터 | | Apple Inc. | 푸시 알림 전달 (알림을 켠 경우) | 푸시 알림 토큰, 메시지 식별자 (제목·보낸 사람은 보내지 않음) | 미국 | | Google LLC (Firebase Analytics) | 사용 통계 (설정에서 끌 수 있음) | 아래 "사용 통계"의 기능 사용 기록, 앱 설치 단위 무작위 식별자, 앱·기기 정보 (메일 내용·주소는 보내지 않음) | 미국 등 Google 데이터센터 |</p>
+<div class="scroll"><table><tr><th>받는 곳</th><th>하는 일</th><th>옮겨지는 정보</th><th>위치</th></tr><tr><td>Cloudflare, Inc.</td><td>메일 수신, 잠긴 메일과 계정 정보 보관, 앱과의 통신</td><td>Lettercast 주소로 온 메일(받는 즉시 잠김), 계정 식별자·주소, 구독 중인 뉴스레터 정보(보낸 사람 이름·이메일 주소), 기기 토큰 해시, 공개키, 접속 IP(일시), 뉴스레터 추가 요청 내용(계정과 연결하지 않음)</td><td>미국 등 Cloudflare의 전 세계 데이터센터</td></tr><tr><td>Apple Inc.</td><td>푸시 알림 전달 (알림을 켠 경우)</td><td>푸시 알림 토큰, 메시지 식별자 (제목·보낸 사람은 보내지 않음)</td><td>미국</td></tr><tr><td>Google LLC (Firebase Analytics)</td><td>사용 통계 (설정에서 끌 수 있음)</td><td>아래 "사용 통계"의 기능 사용 기록, 앱 설치 단위 무작위 식별자, 앱·기기 정보 (메일 내용·주소는 보내지 않음)</td><td>미국 등 Google 데이터센터</td></tr></table></div>
 <ul>
 <li>이전 시기와 방법: 메일이 도착할 때, 앱이 동기화할 때 네트워크(TLS 암호화)로 전송합니다.</li>
 <li>보유 기간: 위 "메일은 이렇게 보관합니다"와 같습니다.</li>
@@ -213,7 +215,10 @@ footer a { color: var(--muted); }
 <ul>
 <li><strong>발행처의 서버</strong>: 메일 속 이미지와 발행처 아이콘을 불러올 때. 설정에서 원격 이미지를 끌 수 있고, 메일 열람을 알리는 추적 픽셀은 기본으로 차단합니다.</li>
 <li><strong>구독 취소</strong>: 사용자가 구독 취소를 확인한 경우에만 메일에 적힌 발행처의 수신 거부 주소로 요청합니다.</li>
-<li><strong>추천 뉴스레터 목록</strong>: 발견 탭을 열 때 Lettercast 서버(api.lettercast.my, Cloudflare)에서 모두에게 같은 목록과 뉴스레터 로고를 내려받습니다. 사용자 정보·구독 목록·메일은 보내지 않으며, 서버는 이 요청을 기록하지 않습니다. 구독은 발행처의 구독 페이지에서 사용자가 직접 신청하며, Lettercast는 주소를 발행처에 대신 넘기지 않습니다.</li>
+<li><strong>추천 뉴스레터 목록</strong>: 발견 탭을 열 때 Lettercast 서버(api.lettercast.my, Cloudflare)에서 모두에게 같은 목록과 뉴스레터 로고를 내려받습니다. 사용자 정보·구독 목록·메일은 보내지 않으며, 서버는 이 요청을 기록하지 않습니다. 사용자 정보는 이 목록 요청에 담기지 않습니다.</li>
+<li><strong>발견 탭에서 구독하기</strong>: 사용자가 구독하기를 누른 뉴스레터에 한해, 앱이 사용자의 Lettercast 주소(필요한 곳은 사용자가 적은 이름)를 그 발행처의 구독 서비스(예: 스티비)에 보내 구독을 신청합니다. 보내기 전에 발행처의 개인정보 수집·이용 동의와(있는 경우) 광고성 정보 수신 동의 내용을 보여 드리며, 광고성 정보 수신이 구독 조건인 곳은 그렇다고 알려 드립니다. 이후 그 주소의 처리는 발행처의 개인정보 처리방침을 따릅니다. 보안 확인("로봇이 아닙니다")이 있는 곳은 앱 안 화면에 주소를 채워 두고 사용자가 직접 확인합니다.</li>
+<li><strong>구독 확인 메일 자동 처리</strong>: 발견 탭에서 구독을 신청한 뒤 48시간 안에 그 발행처의 구독 서비스에서 확인 메일이 오면, 앱이 기기 안에서 메일 속 확인 링크를 찾아 그 주소만 엽니다. 메일 내용은 기기 밖으로 보내지 않습니다.</li>
+<li><strong>뉴스레터 추가 요청</strong>: 발견 탭에서 요청을 보내면 사용자가 적은 뉴스레터 이름이나 링크만 Lettercast 서버로 보냅니다. 서버는 이 내용을 계정과 연결하지 않고 보관하며, 처리한 뒤 30일이 지나면 지웁니다. 링크라면 서버가 그 공개 페이지를 열어 보고, Cloudflare의 AI 모델(Workers AI)이 페이지 내용만으로 뉴스레터인지 확인하고 소개를 씁니다. 요청 내용은 운영자가 확인할 수 있지만 다른 사용자에게는 보이지 않습니다. 요청에는 개인정보를 적지 마세요.</li>
 </ul>
 <h2>사용 통계</h2>
 <p>어떤 기능이 많이 쓰이고 어디서 막히는지 알기 위해 Google의 Firebase Analytics로 사용 통계를 수집합니다.</p>

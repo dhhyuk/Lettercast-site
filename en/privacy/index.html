@@ -147,6 +147,8 @@ p.sub { color: var(--muted); font-size: 18px; max-width: 40em; margin: 0 auto; }
 .doc h2 { font-size: 21px; margin: 36px 0 8px; padding-top: 8px; border-top: 1px solid var(--line); }
 .doc table { border-collapse: collapse; width: 100%; font-size: 15px; }
 .doc th, .doc td { border-bottom: 1px solid var(--line); padding: 8px 6px; text-align: left; vertical-align: top; }
+.doc .scroll { overflow-x: auto; margin: 14px 0; }
+.doc .scroll table { min-width: 600px; }
 .doc .card { margin: 14px 0; }
 .doc .card h2 { margin-top: 0; font-size: 19px; border-top: 0; padding-top: 0; }
 
@@ -166,8 +168,8 @@ footer a { color: var(--muted); }
 <nav><a class="hide-sm" href="../../en/#features">Features</a><a class="hide-sm" href="../../en/#privacy">Privacy</a><a href="../../en/support/">Support</a><a class="pill" href="../../privacy/" lang="ko">한국어</a></nav>
 </div></header>
 <main class="doc"><h1 class="serif">Privacy Policy</h1>
-<p>Effective: November 9, 2026</p>
-<p>Lettercast ("the app") is an iOS app for reading, listening to, and summarizing newsletters. The app creates a dedicated Lettercast email address for you (for example, `k7m2x9q4ta@lettercast.my`) and shows you the newsletters sent to it. It never asks for your name, email, or phone number, and works without signing in.</p>
+<p>Effective: December 10, 2026</p>
+<p>Lettercast ("the app") is an iOS app for reading, listening to, and summarizing newsletters. The app creates a dedicated Lettercast email address for you (for example, <code>k7m2x9q4ta@lettercast.my</code>) and shows you the newsletters sent to it. It never asks for your name, email, or phone number, and works without signing in.</p>
 <h2>Information we process</h2>
 <ul>
 <li><strong>Your Lettercast address and account identifier</strong>: generated randomly when you first open the app. They contain nothing that identifies you.</li>
@@ -203,7 +205,7 @@ footer a { color: var(--muted); }
 <li>Summaries (Apple Foundation Models) and listening (iOS speech synthesis) run entirely on your iPhone. Your mail is never sent anywhere else to be summarized or read aloud.</li>
 </ul>
 <h2>Service providers and international transfers</h2>
-<p>| Recipient | Purpose | Data | Location | |---|---|---|---| | Cloudflare, Inc. | Receiving mail, storing locked mail and account data, communicating with the app | Mail sent to your Lettercast address (locked on arrival), account identifier and address, newsletters you subscribe to (sender name and email address), device token hash, public key, IP address (briefly) | Cloudflare's data centers worldwide, including the United States | | Apple Inc. | Delivering push notifications (if enabled) | Push token, message identifier (no subject or sender) | United States | | Google LLC (Firebase Analytics) | Usage statistics (can be turned off in Settings) | Feature usage described in "Usage statistics", a random per-install identifier, app and device information (no mail content or addresses) | Google data centers, including the United States |</p>
+<div class="scroll"><table><tr><th>Recipient</th><th>Purpose</th><th>Data</th><th>Location</th></tr><tr><td>Cloudflare, Inc.</td><td>Receiving mail, storing locked mail and account data, communicating with the app</td><td>Mail sent to your Lettercast address (locked on arrival), account identifier and address, newsletters you subscribe to (sender name and email address), device token hash, public key, IP address (briefly), newsletter suggestions (not linked to your account)</td><td>Cloudflare's data centers worldwide, including the United States</td></tr><tr><td>Apple Inc.</td><td>Delivering push notifications (if enabled)</td><td>Push token, message identifier (no subject or sender)</td><td>United States</td></tr><tr><td>Google LLC (Firebase Analytics)</td><td>Usage statistics (can be turned off in Settings)</td><td>Feature usage described in "Usage statistics", a random per-install identifier, app and device information (no mail content or addresses)</td><td>Google data centers, including the United States</td></tr></table></div>
 <ul>
 <li>When and how: over the network (TLS-encrypted) when mail arrives and when the app syncs.</li>
 <li>Retention: as described in "How your mail is stored."</li>
@@ -213,7 +215,10 @@ footer a { color: var(--muted); }
 <ul>
 <li><strong>Publishers' servers</strong>: when loading images inside a newsletter and publisher icons. You can turn off remote images in Settings, and tracking pixels that report opens are blocked by default.</li>
 <li><strong>Unsubscribe</strong>: only when you confirm, a request is sent to the unsubscribe address listed in the newsletter.</li>
-<li><strong>Recommended newsletters</strong>: when you open the Discover tab, the app downloads the list and newsletter logos, identical for everyone, from the Lettercast server (api.lettercast.my, Cloudflare). No user information, subscriptions, or mail is sent, and the server does not log these requests. You subscribe yourself on the publisher's page; Lettercast never submits your address for you.</li>
+<li><strong>Recommended newsletters</strong>: when you open the Discover tab, the app downloads the list and newsletter logos, identical for everyone, from the Lettercast server (api.lettercast.my, Cloudflare). No user information, subscriptions, or mail is sent, and the server does not log these requests. No user information is included in this request.</li>
+<li><strong>Subscribing from the Discover tab</strong>: only for a newsletter where you tap Subscribe, the app sends your Lettercast address (and the name you enter, where required) to that publisher's subscription service (for example, Stibee) to sign you up. Before sending, the app shows the publisher's consent to collect and use personal information and, if any, consent to receive promotional messages, and tells you when promotional consent is a condition of subscribing. After that, the publisher's privacy policy applies to that address. Where a security check ("I'm not a robot") is required, the app fills in your address on an in-app page and you complete the check yourself.</li>
+<li><strong>Confirming subscriptions automatically</strong>: if a confirmation email arrives from that publisher's subscription service within 48 hours of subscribing from the Discover tab, the app finds the confirmation link on your device and opens only that link. The email's content never leaves your device.</li>
+<li><strong>Suggesting a newsletter</strong>: when you send a suggestion from the Discover tab, only the newsletter name or link you typed is sent to the Lettercast server. The server keeps it without linking it to your account and deletes it 30 days after it is handled. If it is a link, the server opens that public page, and Cloudflare's AI models (Workers AI) check from the page content alone whether it is a newsletter and write a description. The operator can see suggestions, but other users cannot. Please don't include personal information in a suggestion.</li>
 </ul>
 <h2>Usage statistics</h2>
 <p>To learn which features are used and where people get stuck, we collect usage statistics with Google's Firebase Analytics.</p>

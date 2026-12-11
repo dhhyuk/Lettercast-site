@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-08",
+ "updatedAt": "2026-12-09",
  "categories": [
   {
    "id": "news",
@@ -85,7 +85,13 @@
    "senders": [
     "newneek.co"
    ],
-   "logo": "2d2e0741d055"
+   "logo": "2d2e0741d055",
+   "subscribe": {
+    "method": "web",
+    "formURL": "https://newneek.co/subscribe",
+    "captcha": false,
+    "requiredFields": []
+   }
   },
   {
    "id": "mabunews",
@@ -104,7 +110,20 @@
    "price": "free",
    "subscribeURL": "https://mabunews.stibee.com/subscribe",
    "senders": [],
-   "logo": "113e4eae8a9f"
+   "logo": "113e4eae8a9f",
+   "subscribe": {
+    "method": "stibee",
+    "listId": "56136",
+    "formURL": "https://page.stibee.com/subscriptions/56136",
+    "captcha": false,
+    "requiredFields": [],
+    "confirmHosts": [
+     "stibee.com"
+    ],
+    "policy": "뉴스레터 발송을 위한 최소한의 개인정보를 수집하고 이용합니다. 수집된 정보는 발송 외 다른 목적으로 이용되지 않으며, 서비스가 종료되거나 구독을 해지할 경우 즉시 파기됩니다.",
+    "adAgreement": "마케팅을 위한 개인정보를 수집하고 이용합니다. 수집된 정보는 마케팅 외 다른 목적으로 이용되지 않으며, 서비스가 종료되거나 광고성 정보 수신을 거부하면 즉시 파기됩니다.",
+    "adRequired": true
+   }
   },
   {
    "id": "2daero",
@@ -122,7 +141,23 @@
    "price": "free",
    "subscribeURL": "https://2daero.stibee.com/subscribe",
    "senders": [],
-   "logo": "e52a1eb8e297"
+   "logo": "e52a1eb8e297",
+   "subscribe": {
+    "method": "stibee",
+    "listId": "306680",
+    "formURL": "https://page.stibee.com/subscriptions/306680",
+    "captcha": true,
+    "requiredFields": [
+     "age",
+     "how",
+     "name",
+     "province"
+    ],
+    "confirmHosts": [
+     "stibee.com"
+    ],
+    "policy": "<div>뉴스레터 발송을 위한 최소한의 개인정보를 수집하고 <span style=\"font-size: 16px;\">이용합니다.</span> 수집된 정보는 발송 외 다른 목적으로 이용되지 않으며, 서비스가 종료되거나 구독을 해지할 경우 즉시 파기됩니다.</div>"
+   }
   },
   {
    "id": "celub",
@@ -139,7 +174,21 @@
    "language": "ko",
    "price": "free",
    "subscribeURL": "https://page.stibee.com/subscriptions/239418",
-   "senders": []
+   "senders": [],
+   "subscribe": {
+    "method": "stibee",
+    "listId": "239418",
+    "formURL": "https://page.stibee.com/subscriptions/239418",
+    "captcha": true,
+    "requiredFields": [
+     "job",
+     "name"
+    ],
+    "confirmHosts": [
+     "stibee.com"
+    ],
+    "policy": "뉴스레터 발송을 위한 개인정보를 수집하고 이용합니다.\n수집된 정보는 발송 외 다른 목적으로 이용되지 않으며, 서비스가 종료되거나 구독을 해지할 경우 즉시 파기됩니다."
+   }
   },
   {
    "id": "uppity",
@@ -159,7 +208,13 @@
    "senders": [
     "uppity.co.kr"
    ],
-   "logo": "d4dfa15ebb40"
+   "logo": "d4dfa15ebb40",
+   "subscribe": {
+    "method": "web",
+    "formURL": "https://uppity.co.kr/subscription/",
+    "captcha": false,
+    "requiredFields": []
+   }
   },
   {
    "id": "dailybyte",
@@ -178,7 +233,13 @@
    "subscribeURL": "https://www.mydailybyte.com/about/newsletter",
    "senders": [
     "mydailybyte.com"
-   ]
+   ],
+   "subscribe": {
+    "method": "web",
+    "formURL": "https://www.mydailybyte.com/about/newsletter",
+    "captcha": false,
+    "requiredFields": []
+   }
   },
   {
    "id": "taeng2money",
@@ -196,7 +257,13 @@
    "price": "free",
    "subscribeURL": "https://maily.so/taeng2money",
    "senders": [],
-   "logo": "5e46aae7e79e"
+   "logo": "5e46aae7e79e",
+   "subscribe": {
+    "method": "web",
+    "formURL": "https://maily.so/taeng2money",
+    "captcha": false,
+    "requiredFields": []
+   }
   },
   {
    "id": "geeknews",
@@ -216,7 +283,13 @@
    "senders": [
     "hada.io"
    ],
-   "logo": "9999d0a62f01"
+   "logo": "9999d0a62f01",
+   "subscribe": {
+    "method": "web",
+    "formURL": "https://news.hada.io/blog/subscribe_geeknews",
+    "captcha": false,
+    "requiredFields": []
+   }
   },
   {
    "id": "yozmit",
@@ -237,7 +310,13 @@
    "senders": [
     "wishket.com"
    ],
-   "logo": "432bb635a461"
+   "logo": "432bb635a461",
+   "subscribe": {
+    "method": "web",
+    "formURL": "https://yozm.wishket.com/magazine/newsletter/",
+    "captcha": false,
+    "requiredFields": []
+   }
   },
   {
    "id": "itletter",
@@ -255,7 +334,20 @@
    "price": "free",
    "subscribeURL": "https://itletter.stibee.com/subscribe",
    "senders": [],
-   "logo": "59251b1fb20d"
+   "logo": "59251b1fb20d",
+   "subscribe": {
+    "method": "stibee",
+    "listId": "402986",
+    "formURL": "https://page.stibee.com/subscriptions/402986",
+    "captcha": true,
+    "requiredFields": [
+     "name"
+    ],
+    "confirmHosts": [
+     "stibee.com"
+    ],
+    "policy": "뉴스레터 발송을 위한 최소한의 개인정보를 수집하고 이용합니다. 수집된 정보는 발송 외 다른 목적으로 이용되지 않으며, 서비스가 종료되거나 구독을 해지할 경우 즉시 파기됩니다."
+   }
   },
   {
    "id": "designcompass",
@@ -275,7 +367,13 @@
    "senders": [
     "designcompass.org"
    ],
-   "logo": "8e2c387cc8dc"
+   "logo": "8e2c387cc8dc",
+   "subscribe": {
+    "method": "web",
+    "formURL": "https://maily.so/designcompass",
+    "captcha": false,
+    "requiredFields": []
+   }
   },
   {
    "id": "popoletter",
@@ -294,7 +392,20 @@
    "price": "free",
    "subscribeURL": "https://popoletter.stibee.com/subscribe",
    "senders": [],
-   "logo": "2c9da1504cba"
+   "logo": "2c9da1504cba",
+   "subscribe": {
+    "method": "stibee",
+    "listId": "305818",
+    "formURL": "https://page.stibee.com/subscriptions/305818",
+    "captcha": true,
+    "requiredFields": [
+     "name"
+    ],
+    "confirmHosts": [
+     "stibee.com"
+    ],
+    "policy": "<div><span style=\"font-size: 16px;\">뉴스레터 발송을 위한 최소한의 개인정보를 수집하고 이용합니다. 수집된 정보는 발송 외 다른 목적으로 이용되지 않으며, 서비스가 종료되거나 구독을 해지할 경우 즉시 파기됩니다.</span></div>"
+   }
   },
   {
    "id": "dolletter",
@@ -313,7 +424,20 @@
    "price": "free",
    "subscribeURL": "https://dolletter.stibee.com/subscribe",
    "senders": [],
-   "logo": "1ad38205b9fe"
+   "logo": "1ad38205b9fe",
+   "subscribe": {
+    "method": "stibee",
+    "listId": "153482",
+    "formURL": "https://page.stibee.com/subscriptions/153482",
+    "captcha": false,
+    "requiredFields": [
+     "name"
+    ],
+    "confirmHosts": [
+     "stibee.com"
+    ],
+    "policy": "뉴스레터 발송을 위한 최소한의 개인정보를 수집하고 이용합니다. 수집된 정보는 발송 외 다른 목적으로 이용되지 않으며, 서비스가 종료되거나 구독을 해지할 경우 즉시 파기됩니다."
+   }
   },
   {
    "id": "markethinking",
@@ -331,7 +455,23 @@
    "price": "free",
    "subscribeURL": "https://markethinking.stibee.com/subscribe",
    "senders": [],
-   "logo": "c54b6af6464a"
+   "logo": "c54b6af6464a",
+   "subscribe": {
+    "method": "stibee",
+    "listId": "51974",
+    "formURL": "https://page.stibee.com/subscriptions/51974",
+    "captcha": true,
+    "requiredFields": [
+     "job",
+     "subscribe_career"
+    ],
+    "confirmHosts": [
+     "stibee.com"
+    ],
+    "policy": "<div>뉴스레터, 이벤트, 마케팅 프로모션 등 정보 제공을 위해 이름, 이메일 주소, 연차, 직군을 수집하며, 수집한 개인정보는 <span style=\"font-weight: bold;\" class=\"stb-bold\">동의 철회 시까지 보관합니다.</span> 동의를 거부하실 수 있으나, 동의를 거부하실 경우 뉴스레터 구독에 제한이 있을 수 있습니다.</div>\n<div></div>\n<div>*본 동의를 철회하고자 하시는 경우 openads@openads.co.kr로 연락주시기 바랍니다.</div>",
+    "adAgreement": "마케팅을 위한 개인정보를 수집하고 이용합니다. 수집된 정보는 마케팅 외 다른 목적으로 이용되지 않으며, 서비스가 종료되거나 광고성 정보 수신을 거부하면 즉시 파기됩니다.",
+    "adRequired": true
+   }
   },
   {
    "id": "careet",
@@ -351,7 +491,13 @@
    "senders": [
     "careet.net"
    ],
-   "logo": "c1c312ba87be"
+   "logo": "c1c312ba87be",
+   "subscribe": {
+    "method": "web",
+    "formURL": "https://www.careet.net",
+    "captcha": false,
+    "requiredFields": []
+   }
   },
   {
    "id": "dropshot",
@@ -369,7 +515,21 @@
    "price": "free",
    "subscribeURL": "https://dropshotletter.stibee.com/subscribe",
    "senders": [],
-   "logo": "0d74474dad18"
+   "logo": "0d74474dad18",
+   "subscribe": {
+    "method": "stibee",
+    "listId": "235709",
+    "formURL": "https://page.stibee.com/subscriptions/235709",
+    "captcha": false,
+    "requiredFields": [
+     "company",
+     "name"
+    ],
+    "confirmHosts": [
+     "stibee.com"
+    ],
+    "policy": "뉴스레터 발송을 위한 최소한의 개인정보를 수집하고 이용합니다. 수집된 정보는 발송 외 다른 목적으로 이용되지 않으며, 서비스가 종료되거나 구독을 해지할 경우 즉시 파기됩니다."
+   }
   },
   {
    "id": "windly",
@@ -387,7 +547,18 @@
    "language": "ko",
    "price": "free",
    "subscribeURL": "https://page.stibee.com/subscriptions/155399",
-   "senders": []
+   "senders": [],
+   "subscribe": {
+    "method": "stibee",
+    "listId": "155399",
+    "formURL": "https://page.stibee.com/subscriptions/155399",
+    "captcha": true,
+    "requiredFields": [],
+    "confirmHosts": [
+     "stibee.com"
+    ],
+    "policy": "뉴스레터 발송을 위한 최소한의 개인정보를 수집하고 이용합니다. 수집된 정보는 발송 외 다른 목적으로 이용되지 않으며, 서비스가 종료되거나 구독을 해지할 경우 즉시 파기됩니다."
+   }
   },
   {
    "id": "personalmakers",
@@ -405,7 +576,18 @@
    "price": "free",
    "subscribeURL": "https://personalmakers.stibee.com/subscribe",
    "senders": [],
-   "logo": "c806c9249066"
+   "logo": "c806c9249066",
+   "subscribe": {
+    "method": "stibee",
+    "listId": "376164",
+    "formURL": "https://page.stibee.com/subscriptions/376164",
+    "captcha": true,
+    "requiredFields": [],
+    "confirmHosts": [
+     "stibee.com"
+    ],
+    "policy": "뉴스레터 발송을 위한 최소한의 개인정보를 수집하고 이용합니다. 수집된 정보는 발송 외 다른 목적으로 이용되지 않으며, 서비스가 종료되거나 구독을 해지할 경우 즉시 파기됩니다."
+   }
   },
   {
    "id": "anasdino",
@@ -423,7 +605,21 @@
    "price": "free",
    "subscribeURL": "https://anasdino.stibee.com/subscribe",
    "senders": [],
-   "logo": "d32918c75a66"
+   "logo": "d32918c75a66",
+   "subscribe": {
+    "method": "stibee",
+    "listId": "181623",
+    "formURL": "https://page.stibee.com/subscriptions/181623",
+    "captcha": false,
+    "requiredFields": [
+     "age",
+     "name",
+     "work"
+    ],
+    "confirmHosts": [
+     "stibee.com"
+    ]
+   }
   },
   {
    "id": "hamdok",
@@ -442,7 +638,18 @@
    "price": "free",
    "subscribeURL": "https://hamdok.stibee.com/subscribe",
    "senders": [],
-   "logo": "650365c06b38"
+   "logo": "650365c06b38",
+   "subscribe": {
+    "method": "stibee",
+    "listId": "133922",
+    "formURL": "https://page.stibee.com/subscriptions/133922",
+    "captcha": false,
+    "requiredFields": [],
+    "confirmHosts": [
+     "stibee.com"
+    ],
+    "policy": "뉴스레터 발송을 위한 최소한의 개인정보를 수집하고 이용합니다. 수집된 정보는 발송 외 다른 목적으로 이용되지 않으며, 서비스가 종료되거나 구독을 해지할 경우 즉시 파기됩니다."
+   }
   },
   {
    "id": "allculture",
@@ -460,7 +667,18 @@
    "price": "freemium",
    "subscribeURL": "https://allculture.stibee.com/subscribe",
    "senders": [],
-   "logo": "73074cb55cd1"
+   "logo": "73074cb55cd1",
+   "subscribe": {
+    "method": "stibee",
+    "listId": "390496",
+    "formURL": "https://page.stibee.com/subscriptions/390496",
+    "captcha": true,
+    "requiredFields": [],
+    "confirmHosts": [
+     "stibee.com"
+    ],
+    "policy": "뉴스레터 발송을 위한 최소한의 개인정보를 수집하고 이용합니다. 수집된 정보는 발송 외 다른 목적으로 이용되지 않으며, 서비스가 종료되거나 구독을 해지할 경우 즉시 파기됩니다."
+   }
   },
   {
    "id": "turtleneck",
@@ -478,7 +696,18 @@
    "price": "free",
    "subscribeURL": "https://turtleneckpress.stibee.com/subscribe",
    "senders": [],
-   "logo": "d20eed8d5549"
+   "logo": "d20eed8d5549",
+   "subscribe": {
+    "method": "stibee",
+    "listId": "303735",
+    "formURL": "https://page.stibee.com/subscriptions/303735",
+    "captcha": true,
+    "requiredFields": [],
+    "confirmHosts": [
+     "stibee.com"
+    ],
+    "policy": "<div>뉴스레터 발송을 위한 최소한의 개인정보를 수집하고 이용합니다. 수집된 정보는 발송 외 다른 목적으로 이용되지 않아요. 서비스가 종료되거나 구독을 해지할 경우 즉시 파기됩니다. 걱정하지 마세요!</div>"
+   }
   },
   {
    "id": "epicure",
@@ -497,7 +726,20 @@
    "price": "free",
    "subscribeURL": "https://theepicure.stibee.com/subscribe",
    "senders": [],
-   "logo": "56f002e98c72"
+   "logo": "56f002e98c72",
+   "subscribe": {
+    "method": "stibee",
+    "listId": "155159",
+    "formURL": "https://page.stibee.com/subscriptions/155159",
+    "captcha": true,
+    "requiredFields": [
+     "name"
+    ],
+    "confirmHosts": [
+     "stibee.com"
+    ],
+    "policy": "• 수집 · 이용 항목 : 이메일 주소, 이름\n• 수집 · 이용 목적 : 뉴스레터 발송, 원활한 리뷰 이벤트 진행 (지원자 구독 여부 확인 등) 및 뉴스레터 본문 내 활용\n• 보유 기간 : 뉴스레터 수신 거부 시 즉시 파기\n\n※ 개인정보 수집 및 이용 동의를 거부하실 권리가 있습니다. 단, 동의를 거부할 경우 뉴스레터 구독에 제한이 됩니다."
+   }
   },
   {
    "id": "1hows",
@@ -517,7 +759,13 @@
    "senders": [
     "1hows.com"
    ],
-   "logo": "31ba82cb0959"
+   "logo": "31ba82cb0959",
+   "subscribe": {
+    "method": "web",
+    "formURL": "https://1hows.com/newsletter",
+    "captcha": false,
+    "requiredFields": []
+   }
   },
   {
    "id": "5kkae",
@@ -535,7 +783,18 @@
    "price": "free",
    "subscribeURL": "https://5kkae.stibee.com/subscribe",
    "senders": [],
-   "logo": "0328b6b35446"
+   "logo": "0328b6b35446",
+   "subscribe": {
+    "method": "stibee",
+    "listId": "186513",
+    "formURL": "https://page.stibee.com/subscriptions/186513",
+    "captcha": false,
+    "requiredFields": [],
+    "confirmHosts": [
+     "stibee.com"
+    ],
+    "policy": "뉴스레터 발송을 위한 최소한의 개인정보를 수집하고 이용합니다. 수집된 정보는 발송 외 다른 목적으로 이용되지 않으며, 서비스가 종료되거나 구독을 해지할 경우 즉시 파기됩니다."
+   }
   },
   {
    "id": "oddflat",
@@ -554,7 +813,18 @@
    "price": "free",
    "subscribeURL": "https://oddflat.stibee.com/subscribe",
    "senders": [],
-   "logo": "1779c955a4b7"
+   "logo": "1779c955a4b7",
+   "subscribe": {
+    "method": "stibee",
+    "listId": "282834",
+    "formURL": "https://page.stibee.com/subscriptions/282834",
+    "captcha": true,
+    "requiredFields": [],
+    "confirmHosts": [
+     "stibee.com"
+    ],
+    "policy": "뉴스레터 발송을 위한 최소한의 개인정보를 수집하고 이용합니다. 수집된 정보는 발송 외 다른 목적으로 이용되지 않으며, 서비스가 종료되거나 구독을 해지할 경우 즉시 파기됩니다."
+   }
   },
   {
    "id": "tldr",
@@ -575,7 +845,13 @@
    "senders": [
     "tldrnewsletter.com"
    ],
-   "logo": "78b888bd0bdf"
+   "logo": "78b888bd0bdf",
+   "subscribe": {
+    "method": "web",
+    "formURL": "https://tldr.tech",
+    "captcha": false,
+    "requiredFields": []
+   }
   },
   {
    "id": "morningbrew",
@@ -595,7 +871,13 @@
    "subscribeURL": "https://www.morningbrew.com/daily/subscribe",
    "senders": [
     "morningbrew.com"
-   ]
+   ],
+   "subscribe": {
+    "method": "web",
+    "formURL": "https://www.morningbrew.com/daily/subscribe",
+    "captcha": false,
+    "requiredFields": []
+   }
   },
   {
    "id": "hustle",
@@ -616,7 +898,13 @@
    "senders": [
     "thehustle.co"
    ],
-   "logo": "ba81fc149812"
+   "logo": "ba81fc149812",
+   "subscribe": {
+    "method": "web",
+    "formURL": "https://thehustle.co",
+    "captcha": false,
+    "requiredFields": []
+   }
   },
   {
    "id": "1440",
@@ -637,7 +925,13 @@
    "senders": [
     "join1440.com"
    ],
-   "logo": "eac9ff698ec1"
+   "logo": "eac9ff698ec1",
+   "subscribe": {
+    "method": "web",
+    "formURL": "https://join1440.com",
+    "captcha": false,
+    "requiredFields": []
+   }
   },
   {
    "id": "lenny",
@@ -659,7 +953,13 @@
     "lennysnewsletter@substack.com",
     "lennysnewsletter.com"
    ],
-   "logo": "5b95335a3021"
+   "logo": "5b95335a3021",
+   "subscribe": {
+    "method": "web",
+    "formURL": "https://www.lennysnewsletter.com/subscribe",
+    "captcha": false,
+    "requiredFields": []
+   }
   },
   {
    "id": "pragmatic",
@@ -681,7 +981,13 @@
     "pragmaticengineer@substack.com",
     "pragmaticengineer.com"
    ],
-   "logo": "460739fc9e81"
+   "logo": "460739fc9e81",
+   "subscribe": {
+    "method": "web",
+    "formURL": "https://newsletter.pragmaticengineer.com/subscribe",
+    "captcha": false,
+    "requiredFields": []
+   }
   },
   {
    "id": "benevans",
@@ -702,7 +1008,13 @@
    "senders": [
     "ben-evans.com"
    ],
-   "logo": "0c263d482e9e"
+   "logo": "0c263d482e9e",
+   "subscribe": {
+    "method": "web",
+    "formURL": "https://www.ben-evans.com/newsletter",
+    "captcha": false,
+    "requiredFields": []
+   }
   },
   {
    "id": "hackernewsletter",
@@ -722,7 +1034,13 @@
    "subscribeURL": "https://www.hackernewsletter.com",
    "senders": [
     "hackernewsletter.com"
-   ]
+   ],
+   "subscribe": {
+    "method": "web",
+    "formURL": "https://www.hackernewsletter.com",
+    "captcha": false,
+    "requiredFields": []
+   }
   }
  ]
 }
