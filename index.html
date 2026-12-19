@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lettercast — 뉴스레터를 읽고, 듣고, 요약하기</title>
+<title>Lettercast — 뉴스레터 모아보기·듣기·요약 iPhone 앱</title>
 <meta name="description" content="읽을 만한 뉴스레터를 추천받아 구독하고, 신문처럼 읽고, 라디오처럼 듣고, 요약으로 훑어보는 iPhone 앱.">
-<meta property="og:title" content="Lettercast — 뉴스레터를 읽고, 듣고, 요약하기">
+<meta property="og:title" content="Lettercast — 뉴스레터 모아보기·듣기·요약 iPhone 앱">
 <meta property="og:description" content="읽을 만한 뉴스레터를 추천받아 구독하고, 신문처럼 읽고, 라디오처럼 듣고, 요약으로 훑어보는 iPhone 앱.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#EEEEEC" media="(prefers-color-scheme: light)">
@@ -16,8 +16,16 @@
 <link rel="canonical" href="https://lettercast.my/">
 <link rel="alternate" hreflang="ko" href="https://lettercast.my/">
 <link rel="alternate" hreflang="en" href="https://lettercast.my/en/">
+<link rel="alternate" hreflang="x-default" href="https://lettercast.my/">
 <meta property="og:url" content="https://lettercast.my/">
-<meta property="og:image" content="https://lettercast.my/assets/shot-2-today.jpg">
+<meta property="og:image" content="https://lettercast.my/assets/og-home.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6825173673">
+<meta property="og:site_name" content="Lettercast">
+<meta property="og:locale" content="ko_KR">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Lettercast", "operatingSystem": "iOS 18.0 이상", "applicationCategory": "UtilitiesApplication", "description": "읽을 만한 뉴스레터를 추천받아 구독하고, 신문처럼 읽고, 라디오처럼 듣고, 요약으로 훑어보는 iPhone 앱.", "url": "https://lettercast.my/", "installUrl": "https://apps.apple.com/kr/app/id6825173673", "image": "https://lettercast.my/assets/icon-256.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}, {"@context": "https://schema.org", "@type": "WebSite", "name": "Lettercast", "url": "https://lettercast.my/", "inLanguage": ["ko", "en"]}, {"@context": "https://schema.org", "@type": "Organization", "name": "Lettercast", "url": "https://lettercast.my/", "logo": "https://lettercast.my/assets/icon-256.png", "sameAs": ["https://apps.apple.com/app/id6825173673"]}]</script>
 <style>
 /* 뉴스프린트 (D-073): 회색 신문지 + 먹색 + 레드 잉크, 괘선과 키커로 나누고 모서리는 각지게 */
 :root { color-scheme: light dark;
@@ -227,6 +235,9 @@ footer a { color: var(--muted); }
     <a class="btn btn-ghost" href="test/">테스트 해 보기 →</a>
   </div>
 </div></section>
+<section style="padding:8px 0"><div class="wrap">
+  <div class="card reveal"><span class="tag">읽을거리</span><ul style="margin:10px 0 0;padding-left:20px;line-height:1.9"><li><a href="newsletters/">분야별 뉴스레터 추천 →</a></li><li><a href="guides/listen/">출근길에 뉴스레터 듣는 법 →</a></li><li><a href="guides/newsletter-address/">뉴스레터 전용 주소로 메일함 정리하기 →</a></li></ul></div>
+</div></section>
 <section><div class="wrap center">
   <h2 class="big serif reveal">Lettercast와 보내는 하루</h2>
   <div class="day"><div class="card reveal"><div class="time">08:10</div><h3>지하철에서</h3><p>오늘 받은 뉴스레터의 재생 버튼을 누르고 이어폰을 꽂아요. 경제 뉴스레터부터 차례로 들려요.</p></div><div class="card reveal"><div class="time">12:40</div><h3>점심 먹고</h3><p>오늘의 브리핑으로 남은 뉴스레터를 요약으로 훑어요. 3분이면 충분해요.</p></div><div class="card reveal"><div class="time">21:30</div><h3>자기 전에</h3><p>마음에 든 글 하나를 읽기 모드로 천천히. 좋은 문장엔 하이라이트.</p></div></div>
@@ -254,7 +265,7 @@ footer a { color: var(--muted); }
 </div></section></main>
 <footer><div class="wrap">
 <span>© 2026 Lettercast</span>
-<span><a href="privacy/">개인정보 처리방침</a> · <a href="terms/">이용약관</a> · <a href="support/">지원</a> · <a href="press/">프레스 킷</a></span>
+<span><a href="newsletters/">뉴스레터 추천</a> · <a href="guides/listen/">듣는 법</a> · <a href="privacy/">개인정보 처리방침</a> · <a href="terms/">이용약관</a> · <a href="support/">지원</a> · <a href="press/">프레스 킷</a></span>
 </div></footer>
 
 <script>
