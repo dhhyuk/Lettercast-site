@@ -174,7 +174,7 @@ footer a { color: var(--muted); }
 </div></header>
 <main class="doc"><h1 class="serif">Privacy Policy</h1>
 <p>Effective: December 20, 2026</p>
-<p>Lettercast ("the app") is an iOS app for reading, listening to, and summarizing newsletters. The app creates a dedicated Lettercast email address for you (for example, <code>k7m2x9q4ta@lettercast.my</code>) and shows you the newsletters sent to it. It never asks for your name, email, or phone number, and works without signing in.</p>
+<p>Lettercast ("the app") is an iPhone and Android app for reading, listening to, and summarizing newsletters. The app creates a dedicated Lettercast email address for you (for example, <code>k7m2x9q4ta@lettercast.my</code>) and shows you the newsletters sent to it. It never asks for your name, email, or phone number, and works without signing in.</p>
 <h2>Information we process</h2>
 <ul>
 <li><strong>Your Lettercast address and account identifier</strong>: generated randomly when you first open the app. They contain nothing that identifies you.</li>
@@ -188,7 +188,7 @@ footer a { color: var(--muted); }
 <ul>
 <li>To receive, store, and deliver newsletters sent to your Lettercast address</li>
 <li>To show newsletters by date and publisher, tidy them in reader mode, and read them aloud with on-device speech synthesis</li>
-<li>To create summaries with the on-device model (Apple Foundation Models)</li>
+<li>To create summaries with an on-device AI model (Apple Foundation Models on iPhone, Gemini Nano on Android)</li>
 <li>To notify you about new newsletters and show subscription confirmation emails</li>
 <li>To prevent spam and abuse (per-address volume limits, filtering blocked senders)</li>
 <li>To recommend newsletters you may like, based on the newsletters you subscribe to</li>
@@ -196,21 +196,24 @@ footer a { color: var(--muted); }
 <p>We do not use any of this for advertising, tracking, or training AI models. We do not sell or share your mail. Usage statistics to improve the app are collected separately, only as described in "Usage statistics" below.</p>
 <h2>How your mail is stored</h2>
 <ul>
-<li>When a message arrives, the Lettercast mail server immediately <strong>locks (encrypts) it with a public key created on your iPhone</strong>. The key that unlocks it (the private key) exists only on your iPhone (and in your iCloud Keychain), never on our server. <strong>No one, including the developer, can read the mail stored on the server.</strong></li>
+<li>When a message arrives, the Lettercast mail server immediately <strong>locks (encrypts) it with a public key created on your phone</strong>. The key that unlocks it (the private key) exists only on your phone (and, on iPhone, in your iCloud Keychain), never on our server. <strong>No one, including the developer, can read the mail stored on the server.</strong></li>
 <li>At the moment of arrival, the server briefly processes the message to lock it and to filter spam. The sender address, sender domain, and message identifier are kept only as irreversible hashes (for blocking and duplicate checks). The message size and arrival time are kept as is.</li>
-<li>Stored mail is kept <strong>until you delete your account</strong>, so you can get it back after reinstalling or on a new iPhone. If you choose "Also delete from server" when deleting a message, it is removed from the server too.</li>
+<li>Stored mail is kept <strong>until you delete your account</strong>, so you can get it back after reinstalling or on a new phone. If you choose "Also delete from server" when deleting a message, it is removed from the server too.</li>
 <li>Newsletter subscription records are deleted when you delete your account, mark that sender as not a newsletter, or unsubscribe.</li>
 <li>If no device opens the app for one year, we send a notification and delete the address and all stored mail 30 days later.</li>
 <li>Attachments are stored locked together with the original message but are not opened in the app. Messages larger than 5 MB are not accepted.</li>
 </ul>
 <h2>Information stored on your device</h2>
 <ul>
-<li>Your newsletter list, read status, archive, highlights, notes, and summaries are stored in the app's private space on your iPhone and are included in your device's iCloud Backup if you use it (so you can restore them on a new iPhone). The body cache (up to 200 MB) is not backed up.</li>
-<li>Your account information and private key are stored in the iOS Keychain and, if you use iCloud Keychain, synced end-to-end encrypted to devices signed in to your Apple Account.</li>
-<li>Summaries (Apple Foundation Models) and listening (iOS speech synthesis) run entirely on your iPhone. Your mail is never sent anywhere else to be summarized or read aloud.</li>
+<li>Your newsletter list, read status, archive, highlights, notes, and summaries are stored in the app's private space on your phone.</li>
+<li><strong>iPhone</strong>: included in your device's iCloud Backup if you use it (so you can restore them on a new iPhone). The body cache (up to 200 MB) is not backed up.</li>
+<li><strong>Android</strong>: excluded from Google backups and device-to-device transfers. On a new phone, use your recovery code to keep your address and download the mail stored on the server again.</li>
+<li>On iPhone, your account information and private key are stored in the iOS Keychain and, if you use iCloud Keychain, synced end-to-end encrypted to devices signed in to your Apple Account. On Android, they are encrypted with an Android Keystore key, stored in the app's private space, and never moved to other devices.</li>
+<li>Summaries (Apple Foundation Models on iPhone, Gemini Nano through Google ML Kit on Android) and listening (your phone's speech synthesis, on-device voices only) run entirely on your phone. Your mail is never sent anywhere else to be summarized or read aloud.</li>
+<li>When you use summaries on Android, Google ML Kit sends Google diagnostic and usage-analytics data: device information (manufacturer, model, OS version), app information, a per-install identifier, performance metrics (latency, input and output size), error codes, and configured languages. The mail being summarized and the summaries themselves are not included.</li>
 </ul>
 <h2>Service providers and international transfers</h2>
-<div class="scroll"><table><tr><th>Recipient</th><th>Purpose</th><th>Data</th><th>Location</th></tr><tr><td>Cloudflare, Inc.</td><td>Receiving mail, storing locked mail and account data, communicating with the app</td><td>Mail sent to your Lettercast address (locked on arrival), account identifier and address, newsletters you subscribe to (sender name and email address), device token hash, public key, IP address (briefly), newsletter suggestions (not linked to your account)</td><td>Cloudflare's data centers worldwide, including the United States</td></tr><tr><td>Apple Inc.</td><td>Delivering push notifications (if enabled)</td><td>Push token, message identifier (no subject or sender)</td><td>United States</td></tr><tr><td>Google LLC (Firebase Analytics)</td><td>Usage statistics (can be turned off in Settings)</td><td>Feature usage described in "Usage statistics", a random per-install identifier, app and device information (no mail content or addresses)</td><td>Google data centers, including the United States</td></tr></table></div>
+<div class="scroll"><table><tr><th>Recipient</th><th>Purpose</th><th>Data</th><th>Location</th></tr><tr><td>Cloudflare, Inc.</td><td>Receiving mail, storing locked mail and account data, communicating with the app</td><td>Mail sent to your Lettercast address (locked on arrival), account identifier and address, newsletters you subscribe to (sender name and email address), device token hash, public key, IP address (briefly), newsletter suggestions (not linked to your account)</td><td>Cloudflare's data centers worldwide, including the United States</td></tr><tr><td>Apple Inc.</td><td>Delivering iPhone push notifications (if enabled)</td><td>Push token, message identifier (no subject or sender)</td><td>United States</td></tr><tr><td>Google LLC (Firebase Cloud Messaging)</td><td>Delivering Android push notifications (if enabled)</td><td>Push token, message identifier (no subject or sender)</td><td>Google data centers, including the United States</td></tr><tr><td>Google LLC (ML Kit)</td><td>Diagnostics for Android summaries (if you use them)</td><td>The diagnostic data described in "Information stored on your device" (no mail content or summaries)</td><td>Google data centers, including the United States</td></tr><tr><td>Google LLC (Firebase Analytics)</td><td>Usage statistics (can be turned off in Settings)</td><td>Feature usage described in "Usage statistics", a random per-install identifier, app and device information (no mail content or addresses)</td><td>Google data centers, including the United States</td></tr></table></div>
 <ul>
 <li>When and how: over the network (TLS-encrypted) when mail arrives and when the app syncs.</li>
 <li>Retention: as described in "How your mail is stored."</li>
@@ -228,24 +231,24 @@ footer a { color: var(--muted); }
 <h2>Usage statistics</h2>
 <p>To learn which features are used and where people get stuck, we collect usage statistics with Google's Firebase Analytics.</p>
 <ul>
-<li><strong>What is sent</strong>: screens you open and features you use (for example, starting to listen, viewing a summary, creating a highlight, opening a recommended newsletter, changing a setting), a random per-install identifier (reset when you delete the app), app version, device model, iOS version and language, and an approximate region derived from your IP address</li>
-<li><strong>What is never sent</strong>: mail subjects, bodies or summaries, publisher names and sender addresses, your Lettercast address and account identifier, search terms, or the advertising identifier (IDFA). It is not used for cross-app tracking or advertising.</li>
+<li><strong>What is sent</strong>: screens you open and features you use (for example, starting to listen, viewing a summary, creating a highlight, opening a recommended newsletter, changing a setting), a random per-install identifier (reset when you delete the app), app version, device model, OS version and language, and an approximate region derived from your IP address</li>
+<li><strong>What is never sent</strong>: mail subjects, bodies or summaries, publisher names and sender addresses, your Lettercast address and account identifier, search terms, or advertising identifiers (IDFA on iPhone, the advertising ID on Android). It is not used for cross-app tracking or advertising.</li>
 <li><strong>Turning it off</strong>: Settings → Privacy → turn off "Share usage statistics" and nothing more is sent. Deleting your account also resets this device's analytics identifier.</li>
 <li><strong>Retention</strong>: kept for up to 14 months under Google Analytics data retention settings, then deleted.</li>
 </ul>
 <p>The app contains no advertising or crash reporting SDKs.</p>
 <h2>Payments (Lettercast Plus)</h2>
 <ul>
-<li>Plus subscriptions are billed by Apple (App Store). Neither the app nor the developer receives payment details such as card numbers.</li>
-<li>Whether you're subscribed is checked on your iPhone using Apple-signed purchase records, which are not sent to the Lettercast server.</li>
-<li>The number of newsletters you've listened to for free (for the daily limit) is stored only on your iPhone.</li>
-<li>Usage statistics include only where the subscription screen was opened, the plan chosen (monthly or yearly) and the outcome (purchased, cancelled and so on). Prices, transaction IDs and Apple Account details are not sent.</li>
+<li>Plus subscriptions are billed by Apple (App Store) on iPhone and by Google (Google Play) on Android. Neither the app nor the developer receives payment details such as card numbers.</li>
+<li>Whether you're subscribed is checked on your phone using purchase records signed by Apple or Google Play, which are not sent to the Lettercast server.</li>
+<li>The number of newsletters you've listened to for free (for the daily limit) is stored only on your phone.</li>
+<li>Usage statistics include only where the subscription screen was opened, the plan chosen (monthly or yearly) and the outcome (purchased, cancelled and so on). Prices, transaction IDs and Apple or Google account details are not sent.</li>
 </ul>
 <h2>How we protect your data</h2>
 <ul>
 <li>All connections use HTTPS (TLS); the app refuses unencrypted connections.</li>
 <li>Mail stored on the server can be opened only with your device key, as described above. Server storage is also encrypted at rest (AES-256).</li>
-<li>Data stored on your device is encrypted by iOS Data Protection.</li>
+<li>Data stored on your device is protected by iOS Data Protection or Android device encryption.</li>
 <li>Server logs never contain mail content (subject, sender, or body).</li>
 <li><strong>Reporting security issues</strong>: please email sss989870@gmail.com.</li>
 </ul>
